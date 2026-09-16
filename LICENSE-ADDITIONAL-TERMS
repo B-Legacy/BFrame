@@ -1,0 +1,37 @@
+Additional Terms
+
+1. Mandatory Public Disclosure of Modifications
+Any modification, translation, adaptation, interface change, or derivative work of VenturasCore must be publicly available under the same license (AGPL v3 + these Additional Terms).
+This requirement applies even if the modified version is only used on a private or public FiveM server and not distributed.
+
+2. Prohibition of Private Forks
+You are not permitted to maintain private forks, private versions, or private modifications of VenturasCore.
+All forks and derivative works must be publicly accessible in a repository that is freely viewable without authentication.
+
+3. Prohibition of Commercial Sale
+You are not permitted to sell, license, rent, or commercially distribute VenturasCore or any modified version of it.
+VenturasCore and all derivative works must remain free of charge and open to the public.
+
+4. Mandatory Attribution
+All public forks, modifications, and derivative works must include:
+
+Clear attribution to the original author (“Biel”),
+
+A link to the official VenturasCore repository,
+
+A notice stating that the work is based on VenturasCore.
+
+Removing or obscuring attribution is strictly prohibited.
+
+5. Branding Protection
+You may not remove, alter, or replace any VenturasCore branding, naming, or credit notices included in the original source code unless explicitly allowed by the author.
+
+6. No Closed‑Source Extensions
+Any extension, module, plugin, or system built on top of VenturasCore must also be released under AGPL v3 + these Additional Terms.
+Closed‑source add‑ons are not permitted.
+
+7. Revocation of Permission
+If you violate any of these Additional Terms, your rights to use, modify, or run VenturasCore are automatically revoked, and you must immediately stop using the framework.
+
+8. Acceptance of Terms
+Using, modifying, or running VenturasCore in any environment (including FiveM servers) constitutes acceptance of AGPL v3 and these Additional Terms.
